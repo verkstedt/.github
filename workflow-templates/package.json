@@ -1,4 +1,6 @@
 {
+  "name": "@verkstedt/github-workflow-templates",
+  "version": "0.0.0",
   "scripts": {
     "lint": "run-p \"lint:*\"",
     "lint:js": "eslint ."
